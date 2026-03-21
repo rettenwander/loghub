@@ -7,10 +7,10 @@ import (
 type LogType = string
 
 const (
-	Info  LogType = "Info"
-	Warn  LogType = "Warn"
-	Error LogType = "Error"
-	Debug LogType = "Debug"
+	Info  LogType = "INFO"
+	Warn  LogType = "WARN"
+	Error LogType = "ERROR"
+	Debug LogType = "DEBUG"
 )
 
 type Log struct {
